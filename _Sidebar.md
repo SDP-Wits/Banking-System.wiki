@@ -4,4 +4,4 @@
 
 **Project Documentation**
 
-* [Description](https://github.com/SDP-Wits/Banking-System/wiki/Project Description)
+* [Description](https://github.com/SDP-Wits/Banking-System/wiki/Project-Description)
