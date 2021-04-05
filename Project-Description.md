@@ -1,3 +1,5 @@
+[Description](https://github.com/SDP-Wits/Banking-System/blob/main/README.md)
+
 Description: The purpose of this project is to create a banking mobile application. The application
 allows for two different users to interact with the banking system - customers and administrators. 
 The software will have functionalities such as interacting with user profiles, allowing for 
