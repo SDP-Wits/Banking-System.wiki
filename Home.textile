@@ -1,6 +1,6 @@
 Welcome to the Banking-System wiki!
 
-Scrum Meetings can be found in the Planning folder.
+The Planning folder contains proof of all Scrum Meetings.
 
 Project Analysis and Software Architecture can be found under the Documentation folder.
 These two documents can also be accessed using the quick links on the right.
