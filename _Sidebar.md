@@ -1,9 +1,19 @@
-**Introduction**
 
-* [Home](https://github.com/SDP-Wits/Banking-System/wiki)
+
+
+**About the project**
+
+* [Introduction](https://github.com/SDP-Wits/Banking-System/blob/main/README.md)
+* [Things to note](https://github.com/SDP-Wits/Banking-System/wiki)
+
 
 **Project Documentation**
 
-* [README File](https://github.com/SDP-Wits/Banking-System/blob/main/README.md)
-* [Project Analysis](https://drive.google.com/file/d/1-8z4mm2AlaVLupQ-D-R1I0bjDfGVjdIl/view?usp=sharing)
-* [Architecture](https://drive.google.com/file/d/1LXo4_JQFYa6elHxu4_rPh7r1ajd_ZSu8/view?usp=sharing)
+* [Scrum Meetings](https://github.com/SDP-Wits/Banking-System/tree/main/Planning/Meetings)
+* [Requirements Analysis](https://github.com/SDP-Wits/Banking-System/blob/main/Documentation/Project%20Analysis.pdf)
+* [Software Architecture and Design](https://github.com/SDP-Wits/Banking-System/blob/main/Documentation/Architecture.pdf)
+
+
+**TDD and CI**
+
+* [Coveralls](https://coveralls.io/github/SDP-Wits/Banking-System)
