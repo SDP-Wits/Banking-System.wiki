@@ -12,7 +12,7 @@
 
 
 ## Important Note:
-We were unable to get the Coveralls ignore comment to work, therefore we could not ignore some items that did not require testing.
+We could not get the Coveralls ignore comment to work, therefore we were unable to ignore some things that did not require testing.
 
 
 ### Feel free to use the quick links on the right.
