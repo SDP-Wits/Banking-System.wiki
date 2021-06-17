@@ -1,0 +1,20 @@
+# Welcome to the Banking-System wiki!
+
+## 
+## The Planning Folder contains the following:
+* The analysis and design folder which contains all necessary UML diagrams
+* The meetings folder which contains proof of the various types of Scrum meetings
+
+
+## The Documentation Folder contains the following:
+* Project Analysis Document
+* Software Architecture Document
+
+
+## Important Note:
+We were unable to get the Coveralls ignore comment to work, therefore we could not ignore some items that did not require testing.
+
+
+### Feel free to use the quick links on the right.
+
+
