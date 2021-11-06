@@ -19,5 +19,5 @@
 * [Coveralls](https://coveralls.io/github/SDP-Wits/Banking-System)
 
 
-**High level breakdown - Further information**
+**High level breakdown**
 * [Taiga](https://tree.taiga.io/project/kiaragx-sd-banking-system-1/wiki/home)
