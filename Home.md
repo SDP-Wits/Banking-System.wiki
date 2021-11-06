@@ -14,7 +14,7 @@
 ## Important Note:
 We could not get the Coveralls ignore comment to work, therefore we were unable to ignore some things that did not require testing.
 
-## Further information
+## Further information:
 Use the quick link to Taiga on the right
 
 ### Feel free to use the quick links on the right.
